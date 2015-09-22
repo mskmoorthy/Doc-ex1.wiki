@@ -1,7 +1,7 @@
 Section Header
 ==============
 
--  A bulltted list
+-  A bulleted list
 
 1) Enumerated List
 
