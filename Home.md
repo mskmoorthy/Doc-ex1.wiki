@@ -1,1 +1,3 @@
-Welcome to the Doc-ex1 wiki!
+# CSCI 2963-01 Students
+Welcome to the Doc-ex1 wiki! 
+
