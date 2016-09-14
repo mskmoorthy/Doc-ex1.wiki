@@ -1,5 +1,5 @@
 ###Class exercise.
-## The class website is [https://github.com/rcos/CSCI2963-01](https://github.com/rcos/CSCI2963-01)
+## The class website is [https://github.com/rcos/CSCI2961-01](https://github.com/rcos/CSCI2961-01-Fall2016/)
 
 ### What does the following command do
 
